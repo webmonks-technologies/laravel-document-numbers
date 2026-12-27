@@ -1,5 +1,9 @@
 # Laravel Document Numbers
 
+[![Version](https://img.shields.io/packagist/v/webmonks/laravel-document-numbers.svg?style=flat-square)](https://packagist.org/packages/webmonks/laravel-document-numbers)
+[![Downloads](https://img.shields.io/packagist/dt/webmonks/laravel-document-numbers.svg?style=flat-square)](https://packagist.org/packages/webmonks/laravel-document-numbers)
+[![Stars](https://img.shields.io/github/stars/webmonks-technologies/laravel-document-numbers?style=flat-square&label=stars)](https://github.com/webmonks-technologies/laravel-document-numbers)
+
 Race-safe sequential numbers for invoices, quotations, vouchers and other documents. Laravel 8 to 13, PHP 7.4 to 8.5.
 
 ```bash
